@@ -1,0 +1,36 @@
+CouchTV Beta 0.0.1 - Third-party notices
+
+CouchTV uses the software listed below. Each component remains the property
+of its authors and is covered by its own license, not by CouchTV's terms.
+
+1. python-vlc
+   Copyright (C) the VideoLAN team and contributors
+   License: GNU Lesser General Public License, version 2.1 or later
+   License text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+   Source: https://github.com/oaubert/python-vlc
+
+2. VLC media player / libVLC (installed separately, not included)
+   Copyright (C) VideoLAN and the VLC authors
+   License: GPL 2.0 or later (player), LGPL 2.1 or later (libVLC)
+   Website and source: https://www.videolan.org/vlc/
+
+3. Python and its standard library
+   Copyright (C) Python Software Foundation
+   License: Python Software Foundation License
+   https://docs.python.org/3/license.html
+   That page also lists the licenses of software included with Python,
+   such as OpenSSL, expat, libffi and zlib.
+
+4. Tcl/Tk (user interface)
+   Copyright (C) the Regents of the University of California, Sun
+   Microsystems, Inc. and others
+   License: Tcl/Tk License
+   https://www.tcl-lang.org/software/tcltk/license.html
+
+5. PyInstaller bootloader (used to build the .exe)
+   Copyright (C) PyInstaller Development Team and Giovanni Bajo
+   License: GPL 2.0 or later with the bootloader exception
+   https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt
+
+VLC and VideoLAN are trademarks of VideoLAN. CouchTV is not affiliated with
+or endorsed by VideoLAN, the Python Software Foundation or any TV provider.
