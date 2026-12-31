@@ -24,28 +24,14 @@ Live TV and program info have been tried with a real account. Movies, series, th
 - Windows, 64-bit
 - [VLC media player](https://www.videolan.org/vlc/), **64-bit**
 - An Xtream Codes account
-- To run or build from source: [Python 3](https://www.python.org/downloads/)
 
 ## Install
-
-### Using the released app
 
 1. Install 64-bit VLC.
 2. Download `IPTVPlayer.exe` from the Releases page.
 3. Double-click it.
 
 The app is unsigned, so Windows may show "Windows protected your PC". If you trust your download source, choose **More info**, then **Run anyway**.
-
-### Running from source
-
-```
-py -m pip install python-vlc
-py iptv_player.py
-```
-
-### Building the .exe
-
-Put `iptv_player.py` and `build.bat` in one folder and double-click `build.bat`. The app is created at `dist\IPTVPlayer.exe`.
 
 ## First run
 
@@ -89,7 +75,7 @@ Many providers use `http`, which sends your login without encryption.
 
 | Problem | What to try |
 |---|---|
-| "VLC needed" message | Install 64-bit VLC. When running from source, also install `python-vlc`. |
+| "VLC needed" message | Install 64-bit VLC. |
 | Login fails | Check the server URL, including the port, and your username and password. |
 | Black screen | Wait about 20 seconds, try another channel and close other devices using your account. |
 | No guide info | Your provider may not supply it for that channel. |
@@ -103,3 +89,7 @@ Include your Windows version, what you did and what happened. **Remove your serv
 - No channel logos or movie posters
 - No multi-screen view or scheduled recording
 - No in-app sign-out button
+
+## Credits
+
+CouchTV uses third-party software, including python-vlc and VLC. See `THIRD-PARTY-NOTICES.txt` for details.
